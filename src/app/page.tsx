@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
 import Problem from '@/components/Problem';
 import Solution from '@/components/Solution';
@@ -20,6 +21,7 @@ export default function Home() {
 
   return (
     <main className="min-h-screen">
+      <Navbar />
       <Hero onOpenModal={openModal} />
       <Problem />
       <Solution onOpenModal={openModal} />
